@@ -31,6 +31,8 @@
   <!-- core dependencies -->
   <depend>py_trees</depend>
   <depend>py_trees_ros_interfaces</depend>
+  <depend>action_msgs</depend>
+  <depend>diagnostic_msgs</depend>
   <depend>rcl_interfaces</depend>
   <depend>rclpy</depend>
   <depend>ros2topic</depend>
