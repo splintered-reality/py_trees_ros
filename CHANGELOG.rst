@@ -2,6 +2,12 @@
 Changelog
 =========
 
+2.6.1 (2026-12-29)
+------------------
+* [package] Add missing action_msgs and diagnostic_msgs deps (`#259 <https://github.com/splintered-reality/py_trees_ros/issues/259>`_)
+* [readme] Update py_trees_js version to 0.7.x (`#257 <https://github.com/splintered-reality/py_trees_ros/issues/257>`_)
+* Contributors: Sebastian Castro
+
 2.6.0 (2026-09-10)
 ------------------
 * [docs] Remove duplicate images folder and shrink trees.png file size
